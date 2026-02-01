@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5152736631614083588}
   - component: {fileID: 5869921266946280485}
+  - component: {fileID: -6360031670789877181}
   m_Layer: 0
   m_Name: Wall
   m_TagString: Untagged
@@ -53,3 +54,15 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 256ad72d4458515479237ba5609fe7fc, type: 2}
   - {fileID: 11400000, guid: 21bd47e301be8514aa588f37ad148416, type: 2}
   MaxHealth: 3
+--- !u!114 &-6360031670789877181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2294952732563259593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c1c140c817dc4a44955cf1fc97b4efe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Billboard
